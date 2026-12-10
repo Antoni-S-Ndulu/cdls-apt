@@ -1,0 +1,17 @@
+Package: cdls
+Version: 1.0.0
+Architecture: all
+Maintainer: Antoni S. Ndulu <nduluantoni@gmail.com>
+Depends: bash, coreutils
+Filename: pool/main/c/cdls/cdls_1.0.0_all.deb
+Size: 3708
+MD5sum: ca734b36a03ead0213088a67280323e0
+SHA1: 398087ae2dea2a361d79e5e8076b87502ad4da96
+SHA256: de4a5d96a8d09f7030748bc343091e2b894fff3ea59b2f9d2bcdea81b2ef8ad5
+Section: utils
+Priority: optional
+Description: Change directory and list contents with ls options
+ cdls changes to a target directory and lists its contents using ls,
+ supporting flags such as -l, -la, -lh, -t, -pwd, and --help. Includes an
+ automatic ~/.bashrc wrapper for interactive shells.
+
