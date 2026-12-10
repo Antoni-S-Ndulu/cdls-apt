@@ -3,11 +3,11 @@ Version: 1.0.0
 Architecture: all
 Maintainer: Antoni S. Ndulu <nduluantoni@gmail.com>
 Depends: bash, coreutils
-Filename: pool/main/c/cdls/cdls_1.0.0_all.deb
-Size: 3708
-MD5sum: ca734b36a03ead0213088a67280323e0
-SHA1: 398087ae2dea2a361d79e5e8076b87502ad4da96
-SHA256: de4a5d96a8d09f7030748bc343091e2b894fff3ea59b2f9d2bcdea81b2ef8ad5
+Filename: pool/main/c/cdls/cdls_1.0.1_all.deb
+Size: 3864
+MD5sum: 6860ba93bd2ec59c49ed6b24a28c2f63
+SHA1: d2e27feb67576ea6568ecd864425ae1fa0d1e8b3
+SHA256: 5629fc7c96fe03160d5a0285f4f4a7d4a6830e552761a585dbba3df6575febb4
 Section: utils
 Priority: optional
 Description: Change directory and list contents with ls options
