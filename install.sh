@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_URL="https://github.com/Antoni-S-Ndulu/cdls-apt"
+REPO_URL="https://antoni-s-ndulu.github.io/cdls-apt"
 LIST_FILE="/etc/apt/sources.list.d/cdls.list"
 
 if [[ "${EUID}" -ne 0 ]]; then
