@@ -1,0 +1,7 @@
+Origin: Antoni S. Ndulu cdls APT Repository
+Label: cdls
+Suite: stable
+Codename: stable
+Architectures: all
+Components: main
+Description: APT repository for the cdls command by Antoni S. Ndulu
