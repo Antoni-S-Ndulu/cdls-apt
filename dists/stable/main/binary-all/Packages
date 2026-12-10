@@ -4,10 +4,10 @@ Architecture: all
 Maintainer: Antoni S. Ndulu <nduluantoni@gmail.com>
 Depends: bash, coreutils
 Filename: pool/main/c/cdls/cdls_1.0.2_all.deb
-Size: 3900
-MD5sum: daa2681f1a0e7ede5b907f01c7f69196
-SHA1: b8241852114b31708f4c7eb34ac1f4a4e3f0b803
-SHA256: 54768168e3bac8fdd5aaf5dabe12f9c1e9d73f009e0d7214b6a9935a38157968
+Size: 3988
+MD5sum: 1eb93d838d5735cbd7ff218d1aa4bfce
+SHA1: 8a9c6ef74afe9a6498d42c930bcc9216d97e6a01
+SHA256: 85956fd4b989e8fd114566f0437a51a33d6801d1532a4e9365b25198ab52ed50
 Section: utils
 Priority: optional
 Description: Change directory and list contents with ls options
