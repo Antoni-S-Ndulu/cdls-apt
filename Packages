@@ -32,3 +32,20 @@ Description: Change directory and list contents with ls options
  supporting flags such as -l, -la, -lh, -t, -pwd, and --help. Includes an
  automatic ~/.bashrc wrapper for interactive shells.
 
+Package: cdls
+Version: 1.0.4
+Architecture: all
+Maintainer: Antoni S. Ndulu <nduluantoni@gmail.com>
+Depends: bash, coreutils
+Filename: ./cdls_1.0.4_all.deb
+Size: 4000
+MD5sum: 9401b76055b5cd538323314c9f08a23e
+SHA1: 85f4ee2233e3f5902d2f6f48a104bd4347cbeb4a
+SHA256: b54c06d621222236d64256e9a8f904700a0e10346506989438e2629a9587bbd3
+Section: utils
+Priority: optional
+Description: Change directory and list contents with ls options
+ cdls changes to a target directory and lists its contents using ls,
+ supporting flags such as -l, -la, -lh, -t, -pwd, and --help. Includes an
+ automatic ~/.bashrc wrapper for interactive shells.
+
