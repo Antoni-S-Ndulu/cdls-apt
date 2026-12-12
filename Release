@@ -1,0 +1,37 @@
+Date: Sat, 12 Dec 2026 05:37:06 +0000
+MD5Sum:
+ 539c8d552ec74ebf9b22a26c69ab96e1             1261 Packages
+ 98237f01f473c8f7229bdd5953318869              582 Packages.gz
+ 921f6fdfa9400554a3c07e282fc46e77               38 Release
+ 58f98065fceaa95d26463fff5ed935ee              191 dists/stable/Release
+ f5fa7ecba02db8e20fc8786c09b2f07a              637 dists/stable/main/binary-all/Packages
+ 097aa676521c852cfe5e912fb9ac9c32              463 dists/stable/main/binary-all/Packages.gz
+ f5fa7ecba02db8e20fc8786c09b2f07a              637 dists/stable/main/binary-amd64/Packages
+ 097aa676521c852cfe5e912fb9ac9c32              463 dists/stable/main/binary-amd64/Packages.gz
+SHA1:
+ d494d09d3c2215e24c3e1e053d00b57d2ac8493b             1261 Packages
+ 9301a151c1dbcbdb47a9dbbd1c7edbcdc274445d              582 Packages.gz
+ 9bf037a073e50d909e9fa1e67737cc7fdfd85c87               38 Release
+ 81e9e29058378d75878400024595246ca771da50              191 dists/stable/Release
+ a4f74f85ae97f1fec79f55e040739dca2c55eaaa              637 dists/stable/main/binary-all/Packages
+ 05699087153393f8e5ef4526a8d3d2fac2dfc9aa              463 dists/stable/main/binary-all/Packages.gz
+ a4f74f85ae97f1fec79f55e040739dca2c55eaaa              637 dists/stable/main/binary-amd64/Packages
+ 05699087153393f8e5ef4526a8d3d2fac2dfc9aa              463 dists/stable/main/binary-amd64/Packages.gz
+SHA256:
+ f50c3648ec7318654f816fd5a9ba9e539d0fc779e8e31dd0106e837c0c06a4a5             1261 Packages
+ f5b6ca89158dc315791c6087eb6266647eb20a243bdd529dfa6f9996ce973631              582 Packages.gz
+ 3fb1b398aaf977b5aa437acb1fb6a11ef9b81458608c08d7a263532f4c262382               38 Release
+ bca70fca68807a11d98324e459fe6c28eab776cdb652f2f7dde1996069097343              191 dists/stable/Release
+ 001590e2fa10281cb635ba584daa8e5f14a9d132664e609730324d31152cacc8              637 dists/stable/main/binary-all/Packages
+ 6d4acb10f4fb6333ce2a09a648d829ff978129f4b6277e7f965ebee054410f01              463 dists/stable/main/binary-all/Packages.gz
+ 001590e2fa10281cb635ba584daa8e5f14a9d132664e609730324d31152cacc8              637 dists/stable/main/binary-amd64/Packages
+ 6d4acb10f4fb6333ce2a09a648d829ff978129f4b6277e7f965ebee054410f01              463 dists/stable/main/binary-amd64/Packages.gz
+SHA512:
+ 4dc5aa92f5cf306801b3b37e5bd5b62a8e3db63ae7b7c0b5fa63ea1bd7e09f85d794cb84ba98c34cc0034f5c1bd158fc7a09ca491f6498e140d33e18a8472e97             1261 Packages
+ 9636d78b2e30c6a87f8792d47084d555e834de4e04ca5b6a89c59209f9b10c62508a203bb909129c51d13134ffa217bc28e5da8d73416ba143d7a35ef4e27c01              582 Packages.gz
+ e72fb19e39680ed90a68c6a6fcdc37624f42e7878f5134324264a6091c9702edc6cac4df32e359733a0fccf8761ed1cd6862f4fb233eae27f1bb0374dd8b25ea               38 Release
+ 8095ef187a51f8376b33c10877013e8cfd3b6153bd956f9bf8767efa2ee31306682286d66b367860ea7c00f1e4a33945919215aa244fdd4a0926f4e3c03ce19d              191 dists/stable/Release
+ 4a0c7c6df2549dab87f2755024f126ec6d4e5a8bb31ee96d17fd9feb406a9cf56a6f70b66a0e1bd854528ca57de2df5453b825bed7d151084578901b9154e94a              637 dists/stable/main/binary-all/Packages
+ e7e9cb773bb4d2ee96a2c02690b95c03873f8009bf5e5f0484386f13ac0e786b5172f62185fdd5f46fc33956e90a22572118bbe263e3dc00e3439dd2f7ed5caf              463 dists/stable/main/binary-all/Packages.gz
+ 4a0c7c6df2549dab87f2755024f126ec6d4e5a8bb31ee96d17fd9feb406a9cf56a6f70b66a0e1bd854528ca57de2df5453b825bed7d151084578901b9154e94a              637 dists/stable/main/binary-amd64/Packages
+ e7e9cb773bb4d2ee96a2c02690b95c03873f8009bf5e5f0484386f13ac0e786b5172f62185fdd5f46fc33956e90a22572118bbe263e3dc00e3439dd2f7ed5caf              463 dists/stable/main/binary-amd64/Packages.gz

@@ -1,0 +1,34 @@
+Package: cdls
+Version: 1.0.2
+Architecture: all
+Maintainer: Antoni S. Ndulu <nduluantoni@gmail.com>
+Depends: bash, coreutils
+Filename: ./cdls_1.0.3_all.deb
+Size: 3992
+MD5sum: 54daf3af921bf7638a95161b6c6788e2
+SHA1: 770ba75e25c62102953d19f661d4a6d81b18d4a7
+SHA256: 8bc8194ef5103692584b51cadf57d0877d0976e5a9d059d4adc88614ca5be61a
+Section: utils
+Priority: optional
+Description: Change directory and list contents with ls options
+ cdls changes to a target directory and lists its contents using ls,
+ supporting flags such as -l, -la, -lh, -t, -pwd, and --help. Includes an
+ automatic ~/.bashrc wrapper for interactive shells.
+
+Package: cdls
+Version: 1.0.2
+Architecture: all
+Maintainer: Antoni S. Ndulu <nduluantoni@gmail.com>
+Depends: bash, coreutils
+Filename: ./pool/main/c/cdls/cdls_1.0.2_all.deb
+Size: 3988
+MD5sum: 1eb93d838d5735cbd7ff218d1aa4bfce
+SHA1: 8a9c6ef74afe9a6498d42c930bcc9216d97e6a01
+SHA256: 85956fd4b989e8fd114566f0437a51a33d6801d1532a4e9365b25198ab52ed50
+Section: utils
+Priority: optional
+Description: Change directory and list contents with ls options
+ cdls changes to a target directory and lists its contents using ls,
+ supporting flags such as -l, -la, -lh, -t, -pwd, and --help. Includes an
+ automatic ~/.bashrc wrapper for interactive shells.
+
